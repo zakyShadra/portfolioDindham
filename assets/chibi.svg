@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 580" role="img" aria-label="Karakter chibi armor merah emas">
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#E03131"/>
+      <stop offset="0.45" stop-color="#B11313"/>
+      <stop offset="1" stop-color="#7A0C0C"/>
+    </linearGradient>
+    <linearGradient id="redDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A51212"/>
+      <stop offset="1" stop-color="#5E0808"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#FFE3A3"/>
+      <stop offset="0.4" stop-color="#F2C14E"/>
+      <stop offset="1" stop-color="#C98A1B"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8B33C"/>
+      <stop offset="1" stop-color="#9A6A12"/>
+    </linearGradient>
+    <radialGradient id="arc" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#BDF3FF"/>
+      <stop offset="1" stop-color="#35B6E8"/>
+    </radialGradient>
+    <radialGradient id="flame" cx="0.5" cy="0.15" r="0.85">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.35" stop-color="#8FE9FF"/>
+      <stop offset="0.75" stop-color="#2E9BD6"/>
+      <stop offset="1" stop-color="#2E9BD6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- jet flames -->
+  <path d="M164 508 Q186 580 208 508 Q196 524 186 524 Q176 524 164 508Z" fill="url(#flame)"/>
+  <path d="M272 508 Q294 580 316 508 Q304 524 294 524 Q284 524 272 508Z" fill="url(#flame)"/>
+
+  <!-- legs -->
+  <g stroke="#4A0606" stroke-width="6" stroke-linejoin="round">
+    <path d="M196 428 L188 492 Q188 508 206 508 L224 508 Q236 508 234 492 L230 428Z" fill="url(#redDark)"/>
+    <path d="M250 428 L246 492 Q244 508 256 508 L274 508 Q292 508 292 492 L284 428Z" fill="url(#redDark)"/>
+    <path d="M186 478 L236 478 L236 502 Q236 514 222 514 L200 514 Q186 514 186 500Z" fill="url(#goldDark)"/>
+    <path d="M244 478 L294 478 L294 500 Q294 514 280 514 L258 514 Q244 514 244 502Z" fill="url(#goldDark)"/>
+  </g>
+
+  <!-- left arm down -->
+  <g stroke="#4A0606" stroke-width="6" stroke-linejoin="round">
+    <path d="M168 356 Q122 372 116 420 Q112 452 138 458 Q162 462 170 434 L182 388Z" fill="url(#red)"/>
+    <circle cx="140" cy="452" r="27" fill="url(#gold)"/>
+    <path d="M122 438 Q140 430 158 438" fill="none" stroke="#9A6A12" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- torso -->
+  <g stroke="#4A0606" stroke-width="6" stroke-linejoin="round">
+    <path d="M172 330 Q240 306 308 330 L322 420 Q324 452 292 456 L188 456 Q156 452 158 420Z" fill="url(#red)"/>
+    <path d="M186 338 Q240 320 294 338 L300 392 Q240 410 180 392Z" fill="url(#gold)"/>
+    <path d="M196 414 L284 414 L288 444 L192 444Z" fill="url(#redDark)"/>
+    <path d="M222 414 L240 444 L258 414" fill="none" stroke="#E8B33C" stroke-width="6"/>
+  </g>
+  <circle cx="240" cy="368" r="27" fill="#0E2A38" stroke="#F2C14E" stroke-width="6"/>
+  <circle cx="240" cy="368" r="17" fill="url(#arc)" filter="url(#glow)"/>
+
+  <circle cx="352" cy="238" r="17" fill="url(#arc)" filter="url(#glow)"/>
+  <g stroke="#BDF3FF" stroke-width="5" stroke-linecap="round" opacity="0.9">
+    <path d="M352 186 L352 168"/>
+    <path d="M392 204 L404 192"/>
+    <path d="M312 204 L300 192"/>
+  </g>
+
+  <!-- helmet shell -->
+  <g stroke="#4A0606" stroke-width="7" stroke-linejoin="round">
+    <path d="M240 26
+             C150 26 104 84 104 168
+             C104 238 128 292 168 322
+             Q240 352 312 322
+             C352 292 376 238 376 168
+             C376 84 330 26 240 26Z" fill="url(#red)"/>
+  </g>
+  <!-- shell panel lines -->
+  <g fill="none" stroke="#7A0C0C" stroke-width="5" stroke-linecap="round" opacity="0.75">
+    <path d="M132 96 Q240 58 348 96"/>
+    <path d="M118 176 Q112 244 148 296"/>
+    <path d="M362 176 Q368 244 332 296"/>
+  </g>
+  <!-- ear pods -->
+  <g stroke="#4A0606" stroke-width="6">
+    <circle cx="106" cy="196" r="24" fill="url(#goldDark)"/>
+    <circle cx="374" cy="196" r="24" fill="url(#goldDark)"/>
+    <circle cx="106" cy="196" r="10" fill="#7A0C0C"/>
+    <circle cx="374" cy="196" r="10" fill="#7A0C0C"/>
+  </g>
+
+  <!-- faceplate -->
+  <path d="M240 82
+           C188 82 150 108 146 152
+           L154 216
+           Q162 260 200 282
+           Q240 296 280 282
+           Q318 260 326 216
+           L334 152
+           C330 108 292 82 240 82Z"
+        fill="url(#gold)" stroke="#7A4E08" stroke-width="6" stroke-linejoin="round"/>
+  <!-- cheek panels -->
+  <g fill="none" stroke="#B57F16" stroke-width="5" stroke-linecap="round">
+    <path d="M166 210 L186 252"/>
+    <path d="M314 210 L294 252"/>
+    <path d="M240 82 L240 116"/>
+  </g>
+  <!-- eyes -->
+  <path d="M164 178 L232 166 L224 202 L172 208Z" fill="#8A5A10"/>
+  <path d="M316 178 L248 166 L256 202 L308 208Z" fill="#8A5A10"/>
+  <g filter="url(#glow)">
+    <path d="M172 184 L224 174 L218 196 L178 200Z" fill="#EAFBFF"/>
+    <path d="M308 184 L256 174 L262 196 L302 200Z" fill="#EAFBFF"/>
+  </g>
+  <!-- nose bridge + mouth -->
+  <path d="M240 196 L232 232 Q240 240 248 232Z" fill="#D99A26"/>
+  <g stroke="#7A4E08" stroke-width="6" stroke-linecap="round">
+    <path d="M200 252 L280 252"/>
+    <path d="M216 252 L216 268 M240 252 L240 270 M264 252 L264 268" stroke-width="5"/>
+  </g>
+  <!-- chin plate -->
+  <path d="M206 282 Q240 294 274 282 L266 298 Q240 308 214 298Z" fill="url(#redDark)"/>
+
+  <!-- right arm raised, repulsor, in front of helmet -->
+  <g stroke="#4A0606" stroke-width="6" stroke-linejoin="round">
+    <path d="M300 356 Q362 344 384 296 Q396 264 368 252 Q342 242 328 270 L300 322Z" fill="url(#red)"/>
+    <circle cx="382" cy="248" r="36" fill="url(#gold)"/>
+  </g>
+  <circle cx="382" cy="248" r="18" fill="url(#arc)" filter="url(#glow)"/>
+  <g stroke="#BDF3FF" stroke-width="5" stroke-linecap="round" opacity="0.9">
+    <path d="M382 194 L382 174"/>
+    <path d="M424 214 L437 201"/>
+    <path d="M340 214 L327 201"/>
+  </g>
+  <!-- glossy highlights -->
+  <ellipse cx="176" cy="86" rx="42" ry="20" fill="#FFFFFF" opacity="0.28" transform="rotate(-24 176 86)"/>
+  <ellipse cx="196" cy="110" rx="20" ry="9" fill="#FFFFFF" opacity="0.35" transform="rotate(-24 196 110)"/>
+  <path d="M330 120 Q352 180 338 252" fill="none" stroke="#FFD9D9" stroke-width="7" stroke-linecap="round" opacity="0.35"/>
+</svg>
