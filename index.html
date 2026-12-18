@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dindha Indah Valerina, Portfolio</title>
 <meta name="description" content="Portfolio Dindha Indah Valerina, mahasiswa Ilmu Komunikasi UNSIA, video editor, minat farmasi, bekerja di Solas.">
-<link rel="icon" href="assets/chibi.svg" type="image/svg+xml">
+<link rel="icon" href="assets/chibi.webp" type="image/webp">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -39,7 +39,18 @@
     </div>
     <div class="hero-stage reveal">
       <div class="halo" aria-hidden="true"></div>
-      <img class="chibi" src="assets/chibi.svg" alt="Karakter chibi armor merah emas dengan arc reactor menyala" width="480" height="580">
+      <button class="ironman" type="button" aria-label="Chibi Iron Man, pencet buat repulsor">
+        <span class="ironman-tilt">
+          <img class="chibi" src="assets/chibi.webp" alt="Chibi Iron Man render Blender, armor merah silver emas, arc reactor menyala" width="336" height="820">
+          <i class="glow glow-eye glow-eye-l" aria-hidden="true"></i>
+          <i class="glow glow-eye glow-eye-r" aria-hidden="true"></i>
+          <i class="glow glow-arc" aria-hidden="true"></i>
+          <i class="blast blast-l" aria-hidden="true"></i>
+          <i class="blast blast-r" aria-hidden="true"></i>
+        </span>
+        <span class="ironman-shadow" aria-hidden="true"></span>
+        <span class="ironman-hint">Pencet, repulsor</span>
+      </button>
       <figure class="photo-card">
         <img src="assets/avatar.jpg" alt="Foto profil Dindha" width="150" height="150">
         <figcaption>
@@ -138,7 +149,7 @@
   </section>
 
   <section class="cta reveal">
-    <img class="cta-chibi" src="assets/chibi.svg" alt="" aria-hidden="true" width="480" height="580">
+    <img class="cta-chibi" src="assets/chibi.webp" alt="" aria-hidden="true" width="336" height="820">
     <div>
       <p class="kicker">Avengers, assemble</p>
       <h2>MAU KENALAN<br><span>LEBIH DEKAT?</span></h2>
@@ -150,8 +161,12 @@
 
 <footer>
   <p>Dindha Indah Valerina, ndha.my.id</p>
-  <p class="muted">Dibuat dengan sayang, tema armor merah emas versi chibi.</p>
+  <p class="muted">Dibuat dengan sayang. Chibi Iron Man dimodel dan dirender sendiri di Blender.</p>
 </footer>
+<button class="ironman-mini" type="button" aria-label="Iron Man kecil, pencet buat balik ke atas" hidden>
+  <span class="jet" aria-hidden="true"></span>
+  <img src="assets/chibi.webp" alt="" width="336" height="820">
+</button>
 <script src="app.js"></script>
 </body>
 </html>

@@ -6,8 +6,8 @@ Live di https://ndha.my.id (Cloudflare Pages).
 ## Isi
 - `index.html` halaman utama
 - `style.css` gaya visual, token di `DESIGN.md`
-- `app.js` reveal saat scroll dan chibi mengikuti cursor
-- `assets/chibi.svg` karakter chibi armor merah emas
+- `app.js` reveal scroll, Iron Man miring mengikuti cursor, repulsor saat diklik, mini Iron Man mengikuti scroll
+- `assets/chibi.webp` chibi Iron Man dimodel dan dirender sendiri di Blender, textured, transparan
 - `assets/avatar.jpg` foto profil dari Instagram, foto utama menyusul
 
 ## Deploy

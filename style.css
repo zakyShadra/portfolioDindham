@@ -58,8 +58,52 @@ h2{font-size:clamp(40px,6.5vw,76px);margin-bottom:clamp(28px,4vw,48px)}
   background:radial-gradient(circle,rgba(127,231,255,.13) 0 34%,rgba(177,19,19,.16) 58%,transparent 72%);
   animation:spin 46s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.chibi{position:relative;width:min(380px,78vw);filter:drop-shadow(0 26px 34px rgba(0,0,0,.55));
-  animation:float 4.6s ease-in-out infinite;transform-origin:50% 60%}
+.ironman{position:relative;background:none;border:0;padding:0;cursor:pointer;
+  width:min(248px,56vw);perspective:900px;-webkit-tap-highlight-color:transparent}
+.ironman-tilt{position:relative;display:block;transform-style:preserve-3d;will-change:transform;
+  animation:hover 4.6s ease-in-out infinite}
+@keyframes hover{0%,100%{translate:0 0}50%{translate:0 -18px}}
+.chibi{width:100%;filter:drop-shadow(0 26px 34px rgba(0,0,0,.55))}
+.ironman-shadow{display:block;width:62%;height:26px;margin:2px auto 0;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(0,0,0,.62),transparent 70%);
+  animation:shadowpulse 4.6s ease-in-out infinite}
+@keyframes shadowpulse{0%,100%{transform:scaleX(1);opacity:.85}50%{transform:scaleX(.78);opacity:.5}}
+.ironman-hint{position:absolute;right:-8px;top:46%;writing-mode:vertical-rl;
+  font:700 11px "DM Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);
+  border:1px solid var(--line);background:rgba(11,13,18,.78);padding:10px 6px;border-radius:8px}
+.glow{position:absolute;border-radius:50%;pointer-events:none;mix-blend-mode:screen;
+  background:radial-gradient(circle,#fff 0 18%,var(--arc) 42%,transparent 72%);
+  animation:glowpulse 2.4s ease-in-out infinite}
+.glow-eye{width:17%;aspect-ratio:2.6;transform:translate(-50%,-50%) rotate(-9deg)}
+.glow-eye-l{left:17%;top:33.4%}
+.glow-eye-r{left:62%;top:34.2%;transform:translate(-50%,-50%) rotate(8deg)}
+.glow-arc{width:19%;aspect-ratio:1;left:43%;top:55.2%;transform:translate(-50%,-50%)}
+@keyframes glowpulse{0%,100%{opacity:.42}50%{opacity:.9}}
+.ironman:hover .glow,.ironman:focus-visible .glow{opacity:1}
+.ironman:focus-visible{outline:2px solid var(--arc);outline-offset:6px;border-radius:14px}
+.blast{position:absolute;width:12%;aspect-ratio:1;border-radius:50%;pointer-events:none;opacity:0;
+  transform:translate(-50%,-50%) scale(.3);
+  background:radial-gradient(circle,#fff 0 22%,var(--arc) 45%,rgba(29,127,184,.55) 62%,transparent 74%)}
+.blast-l{left:8.5%;top:71.6%}
+.blast-r{left:91.5%;top:72.2%}
+.ironman.firing .blast{animation:blast .62s cubic-bezier(.16,1,.3,1)}
+.ironman.firing .ironman-tilt{animation:hover 4.6s ease-in-out infinite,recoil .62s ease-out}
+.ironman.firing .glow{opacity:1}
+@keyframes blast{0%{opacity:0;transform:translate(-50%,-50%) scale(.3)}
+  18%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) scale(4.6)}}
+@keyframes recoil{0%{rotate:0deg}22%{rotate:-2.4deg;scale:.965}55%{rotate:1.4deg}100%{rotate:0deg;scale:1}}
+.spark{position:absolute;width:7px;height:7px;border-radius:50%;pointer-events:none;z-index:3;
+  background:var(--arc);box-shadow:0 0 12px var(--arc)}
+.ironman-mini{position:fixed;right:16px;bottom:18px;z-index:30;width:64px;padding:0;border:0;
+  background:none;cursor:pointer;filter:drop-shadow(0 12px 16px rgba(0,0,0,.55));
+  transition:opacity .35s ease,transform .35s ease;-webkit-tap-highlight-color:transparent}
+.ironman-mini[hidden]{display:none}
+.ironman-mini img{width:100%;animation:hover 3.4s ease-in-out infinite}
+.ironman-mini .jet{position:absolute;left:50%;bottom:-4px;width:16px;height:34px;
+  transform:translateX(-50%);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;
+  background:linear-gradient(rgba(127,231,255,.95),rgba(232,179,60,.85),transparent);
+  filter:blur(3px);animation:jet .28s ease-in-out infinite alternate}
+@keyframes jet{from{height:24px;opacity:.65}to{height:40px;opacity:1}}
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -16px}}
 .photo-card{position:absolute;left:0;bottom:6px;display:flex;gap:14px;align-items:center;
   background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:12px 18px 12px 12px;
@@ -109,7 +153,7 @@ h2{font-size:clamp(40px,6.5vw,76px);margin-bottom:clamp(28px,4vw,48px)}
     radial-gradient(rgba(244,241,234,.05) 1.2px,transparent 1.3px),var(--panel);
   background-size:auto,22px 22px,auto;
   border:1px solid var(--line);border-radius:18px;padding:clamp(32px,5vw,56px)}
-.cta-chibi{width:min(210px,42vw);animation:float 4.6s ease-in-out infinite}
+.cta-chibi{width:min(150px,38vw);animation:float 4.6s ease-in-out infinite}
 .cta .lead{margin:0 0 28px}
 
 footer{border-top:1px solid var(--line);padding:34px clamp(18px,5vw,56px);display:flex;
